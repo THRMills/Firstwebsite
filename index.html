@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>mason mount</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+   
+  <div class="center">Clash Royale</div>
+
+
+  <audio id="myAudio"></audio>
+
+
+  <button onclick="playAudioEffect('goldenknight.mp3')"><img src="GoldenKnight.jpg" alt="HTML5 Icon" style="width:500px;height:200px;"></button>
+  <button onclick="playAudioEffect('MEMEME.mp3')"><img src="emote_clash.jpg" alt="HTML5 Icon" style="width:500px;height:200px;"></button>
+  <button onclick="playAudioEffect('67.mp3')"><img src="67image.jpg" alt="HTML5 Icon" style="width:500px;height:200px;"></button>
+
+  <script>
+    function playAudioEffect(src) {
+      const audio = document.getElementById('myAudio');
+      audio.src = src;          
+      audio.currentTime = 0;   
+      audio.play().catch(err => console.error(err));
+    }
+  </script>
+</body>
+</html>

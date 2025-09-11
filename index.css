@@ -1,0 +1,24 @@
+body {
+  background-image: url('clashRoyale.jpg');
+  background-size: background   ;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+
+.center {
+  position: absolute;
+  top: 30%;
+  width: 100%;
+  text-align: center;
+  font-size: 60px;
+  color: red;
+}
+
+h1 { color: red; }
+
+.image {
+      position: absolute;
+      top: 50px; 
+      left: 100px;
